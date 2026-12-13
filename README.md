@@ -29,7 +29,7 @@ pip install pillow
 2. Run the script:
 
 ```bash
-python stego.py
+python main.py
 ```
 
 3. Choose an option from the menu:
